@@ -32,7 +32,7 @@ public class CounterPanel extends JPanel {
         count++;
         label.setText("Count: "+count);
       }
-                             }
+    }
 
     );
   }
